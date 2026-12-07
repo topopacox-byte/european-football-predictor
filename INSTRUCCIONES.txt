@@ -1,0 +1,22 @@
+EUROPEAN FOOTBALL PREDICTOR - ACTUALIZACION 1
+
+CONTENIDO
+- index.html: interfaz ampliada con apartado de fútbol español.
+- app.js: gestión de clubes, categorías, resultados y recalibración ELO.
+
+INSTALACIÓN EN GITHUB
+1. Descarga y descomprime el ZIP.
+2. Abre tu repositorio european-football-predictor en GitHub.
+3. Entra en index.html, pulsa el lápiz (Edit) y sustituye TODO el contenido por el del nuevo index.html.
+4. Pulsa Commit changes.
+5. Repite el proceso con app.js.
+6. No borres manifest.webmanifest, sw.js ni la carpeta icons.
+7. Espera a que GitHub Pages actualice la web. En el móvil, cierra la aplicación y vuelve a abrirla. Si ves la versión antigua, recarga la página o borra la caché del sitio.
+
+IMPORTANTE
+- La aplicación conserva los datos locales existentes porque mantiene la clave de almacenamiento efp_local_v1.
+- Aun así, exporta primero una copia JSON desde Mis datos como precaución.
+- Esta actualización añade el sistema de categorías y el alta manual de clubes. NO contiene todavía los listados completos verificados de todos los equipos españoles de 2026/27.
+- Los equipos nuevos comienzan con ELO provisional 1500. El resultado actualiza el ELO si ambos clubes pertenecen a la misma competición.
+- No hay todavía conexión automática a resultados ni un histórico de 50 temporadas.
+8. Sustituye también sw.js por el incluido en el ZIP. Esta versión cambia la caché a efp-local-v2 para que el móvil descargue los nuevos archivos en vez de seguir mostrando la versión anterior.
